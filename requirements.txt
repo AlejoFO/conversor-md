@@ -1,0 +1,2 @@
+markitdown[az-doc-intel,docx,pdf,pptx,xls,xlsx]
+python-dotenv>=1.0

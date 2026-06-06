@@ -1,0 +1,19 @@
+# Entornos locales
+.venv/
+.env
+
+# Caches Python y pruebas
+.pytest_cache/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.coverage
+htmlcov/
+
+# Builds/paquetes
+dist/
+build/
+
+# Documentos de trabajo y salidas generadas
+input/
+output/
